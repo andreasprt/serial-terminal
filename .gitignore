@@ -1,0 +1,6 @@
+/.venv/
+/build/
+/dist/
+/.uv-cache/
+__pycache__/
+*.spec
